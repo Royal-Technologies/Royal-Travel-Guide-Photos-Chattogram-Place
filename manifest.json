@@ -1,6 +1,6 @@
 {
  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
- "count": 634,
+ "count": 633,
  "entries": [
   {
    "entry_id": "p000003",
@@ -13355,28 +13355,6 @@
    "alt_bn": "",
    "width": "960",
    "height": "640"
-  },
-  {
-   "entry_id": "p001537",
-   "wp_id": "5720",
-   "type": "places",
-   "slug": "butterfly-park-chattogram",
-   "district": "Chattogram",
-   "division": "Chattogram",
-   "image_no": 2,
-   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
-   "path_large": "places/chattogram/butterfly-park-chattogram/02-1200.webp",
-   "path_thumb": "places/chattogram/butterfly-park-chattogram/02-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/butterfly-park-chattogram/02-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/butterfly-park-chattogram/02-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Butterfly_Park_Portland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source_domain": "upload.wikimedia.org",
-   "license": "CC BY-SA 3.0",
-   "credit": "Finetooth",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Butterfly_Park_Portland.jpg",
-   "alt_bn": "বাটারফ্লাই পার্ক",
-   "width": "1200",
-   "height": "753"
   },
   {
    "entry_id": "p001557",
