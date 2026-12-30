@@ -4730,6 +4730,72 @@
   "height": "900"
  },
  {
+  "entry_id": "p000438",
+  "wp_id": 945,
+  "type": "places",
+  "slug": "lohagarh-moth-chandpur",
+  "district": "Chandpur",
+  "division": "Chattogram",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/chandpur/lohagarh-moth-chandpur/01-1200.webp",
+  "path_thumb": "places/chandpur/lohagarh-moth-chandpur/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chandpur/lohagarh-moth-chandpur/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chandpur/lohagarh-moth-chandpur/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Historical_Tomb_%40_Lohagore%2C_Faridgonj%2C_Chandpur%2C_Bangladesh_2013-12-29_17-38.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 3.0",
+  "credit": "User:Mehdi Hassan Rana",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Historical_Tomb_%40_Lohagore%2C_Faridgonj%2C_Chandpur%2C_Bangladesh_2013-12-29_17-38.jpg",
+  "alt_bn": "লোহাগড়া মঠ",
+  "width": 1200,
+  "height": 675
+ },
+ {
+  "entry_id": "p000438",
+  "wp_id": 945,
+  "type": "places",
+  "slug": "lohagarh-moth-chandpur",
+  "district": "Chandpur",
+  "division": "Chattogram",
+  "image_no": 2,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/chandpur/lohagarh-moth-chandpur/02-1200.webp",
+  "path_thumb": "places/chandpur/lohagarh-moth-chandpur/02-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chandpur/lohagarh-moth-chandpur/02-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chandpur/lohagarh-moth-chandpur/02-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Historical_Tomb_%40_Lohagore%2C_Faridgonj%2C_Chandpur%2C_Bangladesh_2013-12-29_17-39.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 3.0",
+  "credit": "User:Mehdi Hassan Rana",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Historical_Tomb_%40_Lohagore%2C_Faridgonj%2C_Chandpur%2C_Bangladesh_2013-12-29_17-39.jpg",
+  "alt_bn": "লোহাগড়া মঠ",
+  "width": 675,
+  "height": 1200
+ },
+ {
+  "entry_id": "p000438",
+  "wp_id": 945,
+  "type": "places",
+  "slug": "lohagarh-moth-chandpur",
+  "district": "Chandpur",
+  "division": "Chattogram",
+  "image_no": 3,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/chandpur/lohagarh-moth-chandpur/03-1200.webp",
+  "path_thumb": "places/chandpur/lohagarh-moth-chandpur/03-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chandpur/lohagarh-moth-chandpur/03-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chandpur/lohagarh-moth-chandpur/03-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Lohagorh_Temple.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Hamim Ebne Alam",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Lohagorh_Temple.jpg",
+  "alt_bn": "লোহাগড়া মঠ",
+  "width": 1200,
+  "height": 998
+ },
+ {
   "entry_id": "p000493",
   "wp_id": "1005",
   "type": "places",
@@ -6510,6 +6576,138 @@
   "alt_bn": "বাটালি হিল",
   "width": "1200",
   "height": "900"
+ },
+ {
+  "entry_id": "p002403",
+  "wp_id": "",
+  "type": "places",
+  "slug": "beas-kund-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/chattogram/beas-kund-chattogram/01-1200.webp",
+  "path_thumb": "places/chattogram/beas-kund-chattogram/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Beas_Kund_%2801%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Beas_Kund_%2801%29.jpg",
+  "alt_bn": "ব্যাস কুন্ড",
+  "width": 1200,
+  "height": 798
+ },
+ {
+  "entry_id": "p002403",
+  "wp_id": "",
+  "type": "places",
+  "slug": "beas-kund-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "image_no": 2,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/chattogram/beas-kund-chattogram/02-1200.webp",
+  "path_thumb": "places/chattogram/beas-kund-chattogram/02-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/02-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/02-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Beas_Kund_%2802%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Beas_Kund_%2802%29.jpg",
+  "alt_bn": "ব্যাস কুন্ড",
+  "width": 1200,
+  "height": 798
+ },
+ {
+  "entry_id": "p002403",
+  "wp_id": "",
+  "type": "places",
+  "slug": "beas-kund-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "image_no": 3,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/chattogram/beas-kund-chattogram/03-1200.webp",
+  "path_thumb": "places/chattogram/beas-kund-chattogram/03-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/03-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/03-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Beas_Kund_%2803%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Beas_Kund_%2803%29.jpg",
+  "alt_bn": "ব্যাস কুন্ড",
+  "width": 1200,
+  "height": 679
+ },
+ {
+  "entry_id": "p002403",
+  "wp_id": "",
+  "type": "places",
+  "slug": "beas-kund-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "image_no": 4,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/chattogram/beas-kund-chattogram/04-1200.webp",
+  "path_thumb": "places/chattogram/beas-kund-chattogram/04-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/04-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/04-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Beas_Kund_%2804%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Beas_Kund_%2804%29.jpg",
+  "alt_bn": "ব্যাস কুন্ড",
+  "width": 1200,
+  "height": 679
+ },
+ {
+  "entry_id": "p002403",
+  "wp_id": "",
+  "type": "places",
+  "slug": "beas-kund-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "image_no": 5,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/chattogram/beas-kund-chattogram/05-1200.webp",
+  "path_thumb": "places/chattogram/beas-kund-chattogram/05-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/05-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/05-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Rangabala_Chowdhury%27s_grave%2C_Beas_Kund_%2801%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Rangabala_Chowdhury%27s_grave%2C_Beas_Kund_%2801%29.jpg",
+  "alt_bn": "ব্যাস কুন্ড",
+  "width": 1200,
+  "height": 798
+ },
+ {
+  "entry_id": "p002403",
+  "wp_id": "",
+  "type": "places",
+  "slug": "beas-kund-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "image_no": 6,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/chattogram/beas-kund-chattogram/06-1200.webp",
+  "path_thumb": "places/chattogram/beas-kund-chattogram/06-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/06-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/06-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Unknown_graves%2C_Beas_Kund_%2801%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Unknown_graves%2C_Beas_Kund_%2801%29.jpg",
+  "alt_bn": "ব্যাস কুন্ড",
+  "width": 1200,
+  "height": 798
  },
  {
   "entry_id": "p000127",
@@ -9554,7 +9752,7 @@
   "slug": "fisheries-museum-cvasu-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/chattogram/fisheries-museum-cvasu-chattogram/01-1200.webp",
   "path_thumb": "places/chattogram/fisheries-museum-cvasu-chattogram/01-600.webp",
@@ -9566,8 +9764,8 @@
   "credit": "Rafi Bin Tofa",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Fisheries_Museum_%28cropped%29.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 1133
+  "width": "1200",
+  "height": "1133"
  },
  {
   "entry_id": "p001780",
@@ -11930,7 +12128,7 @@
   "slug": "our-lady-of-the-holy-rosary-cathedral-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/chattogram/our-lady-of-the-holy-rosary-cathedral-chattogram/01-1200.webp",
   "path_thumb": "places/chattogram/our-lady-of-the-holy-rosary-cathedral-chattogram/01-600.webp",
@@ -11942,8 +12140,8 @@
   "credit": "Bazaan",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Patharghatta_Catholic_Church_Chittagong.JPG",
   "alt_bn": "আওয়ার লেডি অব দ্য হলি রোজারি ক্যাথেড্রাল",
-  "width": 800,
-  "height": 1000
+  "width": "800",
+  "height": "1000"
  },
  {
   "entry_id": "p002087",
@@ -11952,7 +12150,7 @@
   "slug": "our-lady-of-the-holy-rosary-cathedral-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/chattogram/our-lady-of-the-holy-rosary-cathedral-chattogram/02-1200.webp",
   "path_thumb": "places/chattogram/our-lady-of-the-holy-rosary-cathedral-chattogram/02-600.webp",
@@ -11964,8 +12162,8 @@
   "credit": "Krypto20",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chittagong_portuguese_church.JPG",
   "alt_bn": "আওয়ার লেডি অব দ্য হলি রোজারি ক্যাথেড্রাল",
-  "width": 1000,
-  "height": 800
+  "width": "1000",
+  "height": "800"
  },
  {
   "entry_id": "p002202",
@@ -11974,7 +12172,7 @@
   "slug": "oxygen-square-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/chattogram/oxygen-square-chattogram/01-1200.webp",
   "path_thumb": "places/chattogram/oxygen-square-chattogram/01-600.webp",
@@ -11986,8 +12184,8 @@
   "credit": "চিত্রকথক",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Oxygen_Circle.jpg",
   "alt_bn": "অক্সিজেন মোড়",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000577",
@@ -13404,7 +13602,7 @@
   "slug": "sreepur-bura-mosque-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/chattogram/sreepur-bura-mosque-chattogram/01-1200.webp",
   "path_thumb": "places/chattogram/sreepur-bura-mosque-chattogram/01-600.webp",
@@ -13416,8 +13614,8 @@
   "credit": "MustafaKamal",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Shreepur_Bura_Masjid.jpg",
   "alt_bn": "শ্রীপুর বুড়া মসজিদ",
-  "width": 480,
-  "height": 391
+  "width": "480",
+  "height": "391"
  },
  {
   "entry_id": "p002208",
@@ -13426,7 +13624,7 @@
   "slug": "sri-sri-sita-tample-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/chattogram/sri-sri-sita-tample-chattogram/01-1200.webp",
   "path_thumb": "places/chattogram/sri-sri-sita-tample-chattogram/01-600.webp",
@@ -13438,8 +13636,8 @@
   "credit": "Moheen Reeyad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Sita_Temple_%2801%29.jpg",
   "alt_bn": "শ্রী শ্রী সীতা মন্দির",
-  "width": 1200,
-  "height": 798
+  "width": "1200",
+  "height": "798"
  },
  {
   "entry_id": "p002208",
@@ -13448,7 +13646,7 @@
   "slug": "sri-sri-sita-tample-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/chattogram/sri-sri-sita-tample-chattogram/02-1200.webp",
   "path_thumb": "places/chattogram/sri-sri-sita-tample-chattogram/02-600.webp",
@@ -13460,8 +13658,8 @@
   "credit": "Moheen Reeyad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Inside%2C_Sri_Sri_Sita_Temple_%2801%29.jpg",
   "alt_bn": "শ্রী শ্রী সীতা মন্দির",
-  "width": 1200,
-  "height": 798
+  "width": "1200",
+  "height": "798"
  },
  {
   "entry_id": "p002208",
@@ -13470,7 +13668,7 @@
   "slug": "sri-sri-sita-tample-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/chattogram/sri-sri-sita-tample-chattogram/03-1200.webp",
   "path_thumb": "places/chattogram/sri-sri-sita-tample-chattogram/03-600.webp",
@@ -13482,8 +13680,8 @@
   "credit": "Moheen Reeyad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Nameplate%2C_Sri_Sri_Sita_Temple_%2801%29.jpg",
   "alt_bn": "শ্রী শ্রী সীতা মন্দির",
-  "width": 1200,
-  "height": 798
+  "width": "1200",
+  "height": "798"
  },
  {
   "entry_id": "p002208",
@@ -13492,7 +13690,7 @@
   "slug": "sri-sri-sita-tample-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/chattogram/sri-sri-sita-tample-chattogram/04-1200.webp",
   "path_thumb": "places/chattogram/sri-sri-sita-tample-chattogram/04-600.webp",
@@ -13504,8 +13702,8 @@
   "credit": "Moheen Reeyad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Sita_Temple_%2802%29.jpg",
   "alt_bn": "শ্রী শ্রী সীতা মন্দির",
-  "width": 1200,
-  "height": 670
+  "width": "1200",
+  "height": "670"
  },
  {
   "entry_id": "p000725",
@@ -17078,7 +17276,7 @@
   "slug": "ramkot-tirthadham-coxs-bazar",
   "district": "Cox's Bazar",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/01-1200.webp",
   "path_thumb": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/01-600.webp",
@@ -17090,8 +17288,8 @@
   "credit": "Archaeologist Mahbub",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%97%E0%A7%8E%E0%A6%9A%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%8B%E0%A6%A4%E0%A6%BF-%E0%A6%9A%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%8B%E0%A6%A4%E0%A6%BF_%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0.jpg",
   "alt_bn": "রামকোট তীর্থধাম",
-  "width": 675,
-  "height": 1200
+  "width": "675",
+  "height": "1200"
  },
  {
   "entry_id": "p002095",
@@ -17100,7 +17298,7 @@
   "slug": "ramkot-tirthadham-coxs-bazar",
   "district": "Cox's Bazar",
   "division": "Chattogram",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/02-1200.webp",
   "path_thumb": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/02-600.webp",
@@ -17112,8 +17310,8 @@
   "credit": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Ramkot_Tirthdham_%281%29.jpg",
   "alt_bn": "রামকোট তীর্থধাম",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p002095",
@@ -17122,7 +17320,7 @@
   "slug": "ramkot-tirthadham-coxs-bazar",
   "district": "Cox's Bazar",
   "division": "Chattogram",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/03-1200.webp",
   "path_thumb": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/03-600.webp",
@@ -17134,8 +17332,8 @@
   "credit": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Ramkot_Tirthdham_%2810%29.jpg",
   "alt_bn": "রামকোট তীর্থধাম",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p002095",
@@ -17144,7 +17342,7 @@
   "slug": "ramkot-tirthadham-coxs-bazar",
   "district": "Cox's Bazar",
   "division": "Chattogram",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/04-1200.webp",
   "path_thumb": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/04-600.webp",
@@ -17156,8 +17354,8 @@
   "credit": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Ramkot_Tirthdham_%2811%29.jpg",
   "alt_bn": "রামকোট তীর্থধাম",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "p002095",
@@ -17166,7 +17364,7 @@
   "slug": "ramkot-tirthadham-coxs-bazar",
   "district": "Cox's Bazar",
   "division": "Chattogram",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/05-1200.webp",
   "path_thumb": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/05-600.webp",
@@ -17178,8 +17376,8 @@
   "credit": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Ramkot_Tirthdham_%2812%29.jpg",
   "alt_bn": "রামকোট তীর্থধাম",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "p002095",
@@ -17188,7 +17386,7 @@
   "slug": "ramkot-tirthadham-coxs-bazar",
   "district": "Cox's Bazar",
   "division": "Chattogram",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/06-1200.webp",
   "path_thumb": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/06-600.webp",
@@ -17200,8 +17398,8 @@
   "credit": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Ramkot_Tirthdham_%2813%29.jpg",
   "alt_bn": "রামকোট তীর্থধাম",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p001163",
@@ -17469,12 +17667,12 @@
  },
  {
   "entry_id": "p000680",
-  "wp_id": 1209,
+  "wp_id": "1209",
   "type": "places",
   "slug": "shapuree-island-coxsbazar",
   "district": "Cox's Bazar",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cox-s-bazar/shapuree-island-coxsbazar/01-1200.webp",
   "path_thumb": "places/cox-s-bazar/shapuree-island-coxsbazar/01-600.webp",
@@ -17486,8 +17684,8 @@
   "credit": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Golar_chor%2C_Shapuree_Island_01.jpg",
   "alt_bn": "শাহপরীর দ্বীপ",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000705",
@@ -18040,6 +18238,72 @@
   "height": "900"
  },
  {
+  "entry_id": "p002405",
+  "wp_id": "",
+  "type": "places",
+  "slug": "vimutti-vipassana-meditation-centre-coxs-bazar",
+  "district": "Cox's Bazar",
+  "division": "Chattogram",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/01-1200.webp",
+  "path_thumb": "places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Statues_of_Gautama_Buddha%2C_Vimutti_Vipassana_Meditation_Centre_%28132114%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Statues_of_Gautama_Buddha%2C_Vimutti_Vipassana_Meditation_Centre_%28132114%29.jpg",
+  "alt_bn": "বিমুক্তি বিদর্শন ভাবনা কেন্দ্র",
+  "width": 900,
+  "height": 1200
+ },
+ {
+  "entry_id": "p002405",
+  "wp_id": "",
+  "type": "places",
+  "slug": "vimutti-vipassana-meditation-centre-coxs-bazar",
+  "district": "Cox's Bazar",
+  "division": "Chattogram",
+  "image_no": 2,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/02-1200.webp",
+  "path_thumb": "places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/02-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/02-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/02-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Statue_of_Gautama_Buddha%2C_Vimutti_Vipassana_Meditation_Centre_%28132132%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Gautama_Buddha%2C_Vimutti_Vipassana_Meditation_Centre_%28132132%29.jpg",
+  "alt_bn": "বিমুক্তি বিদর্শন ভাবনা কেন্দ্র",
+  "width": 900,
+  "height": 1200
+ },
+ {
+  "entry_id": "p002405",
+  "wp_id": "",
+  "type": "places",
+  "slug": "vimutti-vipassana-meditation-centre-coxs-bazar",
+  "district": "Cox's Bazar",
+  "division": "Chattogram",
+  "image_no": 3,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/03-1200.webp",
+  "path_thumb": "places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/03-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/03-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/03-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Statue_of_Gautama_Buddha%2C_Vimutti_Vipassana_Meditation_Centre_%28132148%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Gautama_Buddha%2C_Vimutti_Vipassana_Meditation_Centre_%28132148%29.jpg",
+  "alt_bn": "বিমুক্তি বিদর্শন ভাবনা কেন্দ্র",
+  "width": 900,
+  "height": 1200
+ },
+ {
   "entry_id": "p001794",
   "wp_id": "",
   "type": "places",
@@ -18398,7 +18662,7 @@
   "slug": "chandi-mura-cumilla",
   "district": "Cumilla",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cumilla/chandi-mura-cumilla/01-1200.webp",
   "path_thumb": "places/cumilla/chandi-mura-cumilla/01-600.webp",
@@ -18410,8 +18674,8 @@
   "credit": "Ferdous",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chondimura_temple_%2812%29.jpg",
   "alt_bn": "চন্ডীমুড়া",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p002096",
@@ -18420,7 +18684,7 @@
   "slug": "chandi-mura-cumilla",
   "district": "Cumilla",
   "division": "Chattogram",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cumilla/chandi-mura-cumilla/02-1200.webp",
   "path_thumb": "places/cumilla/chandi-mura-cumilla/02-600.webp",
@@ -18432,8 +18696,8 @@
   "credit": "Ferdous",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chondimura_temple_%2810%29.jpg",
   "alt_bn": "চন্ডীমুড়া",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002096",
@@ -18442,7 +18706,7 @@
   "slug": "chandi-mura-cumilla",
   "district": "Cumilla",
   "division": "Chattogram",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cumilla/chandi-mura-cumilla/03-1200.webp",
   "path_thumb": "places/cumilla/chandi-mura-cumilla/03-600.webp",
@@ -18454,8 +18718,8 @@
   "credit": "Ferdous",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chondimura_temple_%2811%29.jpg",
   "alt_bn": "চন্ডীমুড়া",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p002096",
@@ -18464,7 +18728,7 @@
   "slug": "chandi-mura-cumilla",
   "district": "Cumilla",
   "division": "Chattogram",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cumilla/chandi-mura-cumilla/04-1200.webp",
   "path_thumb": "places/cumilla/chandi-mura-cumilla/04-600.webp",
@@ -18476,8 +18740,8 @@
   "credit": "Ferdous",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chondimura_temple_%2813%29.jpg",
   "alt_bn": "চন্ডীমুড়া",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002096",
@@ -18486,7 +18750,7 @@
   "slug": "chandi-mura-cumilla",
   "district": "Cumilla",
   "division": "Chattogram",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cumilla/chandi-mura-cumilla/05-1200.webp",
   "path_thumb": "places/cumilla/chandi-mura-cumilla/05-600.webp",
@@ -18498,8 +18762,8 @@
   "credit": "Ferdous",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chondimura_temple_%2814%29.jpg",
   "alt_bn": "চন্ডীমুড়া",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002096",
@@ -18508,7 +18772,7 @@
   "slug": "chandi-mura-cumilla",
   "district": "Cumilla",
   "division": "Chattogram",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cumilla/chandi-mura-cumilla/06-1200.webp",
   "path_thumb": "places/cumilla/chandi-mura-cumilla/06-600.webp",
@@ -18520,8 +18784,8 @@
   "credit": "Ferdous",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chondimura_temple_%286%29.jpg",
   "alt_bn": "চন্ডীমুড়া",
-  "width": 882,
-  "height": 1193
+  "width": "882",
+  "height": "1193"
  },
  {
   "entry_id": "p002276",
@@ -18794,7 +19058,7 @@
   "slug": "juddho-joy-cumilla",
   "district": "Cumilla",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cumilla/juddho-joy-cumilla/01-1200.webp",
   "path_thumb": "places/cumilla/juddho-joy-cumilla/01-600.webp",
@@ -18806,8 +19070,8 @@
   "credit": "Abdul Kuddus",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7_%E0%A6%9C%E0%A6%AF%E0%A6%BC_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%2C%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%2CBangladesh.jpg",
   "alt_bn": "যুদ্ধ জয়",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p002161",
@@ -18816,7 +19080,7 @@
   "slug": "lalmai-hill-cumilla",
   "district": "Cumilla",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cumilla/lalmai-hill-cumilla/01-1200.webp",
   "path_thumb": "places/cumilla/lalmai-hill-cumilla/01-600.webp",
@@ -18828,8 +19092,8 @@
   "credit": "Ferdous",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Lalmai%2C_comilla_%285%29.jpg",
   "alt_bn": "লালমাই পাহাড়",
-  "width": 716,
-  "height": 1200
+  "width": "716",
+  "height": "1200"
  },
  {
   "entry_id": "p002161",
@@ -18838,7 +19102,7 @@
   "slug": "lalmai-hill-cumilla",
   "district": "Cumilla",
   "division": "Chattogram",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cumilla/lalmai-hill-cumilla/02-1200.webp",
   "path_thumb": "places/cumilla/lalmai-hill-cumilla/02-600.webp",
@@ -18850,8 +19114,8 @@
   "credit": "Shamim 737",
   "credit_url": "https://commons.wikimedia.org/wiki/File:At_lalmai_Hill.jpg",
   "alt_bn": "লালমাই পাহাড়",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p001797",
@@ -23260,7 +23524,7 @@
   "slug": "maithai-jama-haphong-rangamati",
   "district": "Rangamati",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/rangamati/maithai-jama-haphong-rangamati/01-1200.webp",
   "path_thumb": "places/rangamati/maithai-jama-haphong-rangamati/01-600.webp",
@@ -23272,8 +23536,8 @@
   "credit": "Fahimhasan",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Maithaijama_Haphong.JPG",
   "alt_bn": "",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002182",
